@@ -1,0 +1,23 @@
+ELEVATE LABS TASK-1
+
+ Data Cleaning and Pre Processing
+
+Dataset:Superstore Sales Dataset  
+Source:Kaggle  
+Tool Used: Microsoft Excel
+
+CLEANING ACTIVITIES
+
+1. Checked and handled missing values.
+2. Identified and removed duplicate records where applicable.
+3. Standardized text values.
+4. Converted dates into a consistent format.
+5. Standardized column names using lowercase and underscores.
+6. Checked and corrected data types.
+
+DELIVERABLES
+- Cleaned Superstore dataset.
+- Data cleaning summary.
+
+FINAL ANALYSIS
+The Superstore dataset was cleaned and prepared for further data analysis and visualization.
